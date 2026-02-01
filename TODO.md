@@ -1,0 +1,11 @@
+# Další kroky
+- [x] Zajistit jednotné kódování HTML (UTF-8 bez BOM) a odstranit `&#xFFFD;` – cíl: veškerý obsah se správnou diakritikou a bez náhradních znaků napříč editorem, buildem i serverem.
+- [x] Doplnit `<meta>` description, OG/Twitter karty a canonical do `public/index.html` – cíl: zlepšit SEO náhledy, sdílení na sociálních sítích i jednoznačnou indexaci hlavní URL.
+- [x] Navrhnout strukturu pro lokalizované URL (`/`, `/en/`, `/de/`) + `<link rel="alternate" hreflang="…">` – cíl: umožnit vyhledávačům a uživatelům správně přepínat mezi jazykovými verzemi bez duplikace obsahu.
+- [x] Optimalizovat hero video: `poster`, `preload="metadata"`, kratší smyčka a vyvážený overlay – cíl: rychlejší načtení stránky a lepší čitelnost textu v hero sekci na všech zařízeních.
+- [x] Aktualizovat zastaralé Tailwind třídy (`aspect-w-16` → `aspect-[16/9]` atd.) – cíl: být kompatibilní s aktuální verzí Tailwindu a připravit projekt na budoucí build proces.
+- [x] Implementovat mobilní menu toggle s `aria-expanded` a přístupností – cíl: zpřístupnit navigaci na mobilech pro všechny uživatele včetně asistivních technologií.
+- [x] Připravit plán na přechod formuláře z `mailto` na serverless endpoint (Formspree/SendGrid) – cíl: zajistit spolehlivé doručení poptávek, antispam ochranu a možnost rozšířeného workflow. → Kroky: 1) vytvořit `/api/contact` ve Functions/Vercel, 2) ověřit data a antispam (honeypot + rate limit), 3) posílat notifikace přes SendGrid, 4) vracet JSON odpověď pro frontend.
+- [x] Doplnit B2B důvěryhodnostní prvky (loga klientů, certifikace, reference) – cíl: zvýšit konverze díky sociálním důkazům a relevantním informacím pro nákupní rozhodování.
+- [x] Vložit `schema.org` JSON-LD pro `Organization` a `ContactPage` – cíl: poskytnout vyhledávačům strukturovaná data pro lepší zobrazení značky a kontaktních informací.
+- [x] Vymyslet build pipeline pro Tailwind (purge, preload fontů, `display=swap`) – cíl: snížit velikost CSS, zrychlit první vykreslení a mít kontrolu nad produkčním buildem. → Doporučení: 1) přejít na Vite + Tailwind CLI s `content` konfigurací, 2) přidat `@tailwindcss/forms` a `@tailwindcss/typography` do build pipeline, 3) používat `npm run build` s `NODE_ENV=production` + `postcss` (autoprefixer), 4) generovat kritické CSS a preloadovat fonty přes `<link rel="preload" as="style">`.
