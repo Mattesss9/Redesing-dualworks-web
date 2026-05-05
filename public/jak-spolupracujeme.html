@@ -64,22 +64,11 @@
         <header class="sticky top-0 z-40 border-b border-[#283039] bg-background-dark/90 backdrop-blur">
             <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 md:px-8">
                 <a href="/" class="flex items-center gap-3 text-white">
-                    <img src="https://firebasestorage.googleapis.com/v0/b/dualworks-web.firebasestorage.app/o/Logo%20DW2%20pransparent.png?alt=media&token=77ee5a1a-128f-4fcb-b573-b6c0bf404583" alt="DualWorks s.r.o." class="h-12 w-auto md:h-16" />
-                    <span class="hidden text-sm font-semibold tracking-wide sm:block">DualWorks s.r.o.</span>
+                    <img src="https://firebasestorage.googleapis.com/v0/b/dualworks-web.firebasestorage.app/o/Logo%20DW2%20pransparent.png?alt=media&token=77ee5a1a-128f-4fcb-b573-b6c0bf404583" alt="DualWorks" class="h-12 w-auto md:h-16" />
                 </a>
                 <nav class="hidden items-center gap-5 text-sm font-medium md:flex">
                     <a class="transition-colors hover:text-primary" href="/">Domů</a>
                     <a class="text-primary" href="/jak-spolupracujeme.html" aria-current="page">Jak spolupracujeme</a>
-                    <details class="relative">
-                        <summary class="flex cursor-pointer items-center gap-2 transition-colors hover:text-primary [&::-webkit-details-marker]:hidden">
-                            <span>Scénáře</span>
-                            <span class="material-symbols-outlined text-base" aria-hidden="true">expand_more</span>
-                        </summary>
-                        <div class="absolute left-0 top-full z-50 mt-3 w-56 rounded-2xl border border-white/10 bg-background-dark/95 p-2 shadow-soft backdrop-blur">
-                            <a class="block rounded-xl px-3 py-2 text-sm text-gray-200 transition hover:bg-white/10 hover:text-white" href="/krizovy-scenar.html">Krizový scénář</a>
-                            <a class="block rounded-xl px-3 py-2 text-sm text-gray-200 transition hover:bg-white/10 hover:text-white" href="/dlouhodobe-kapacity.html">Dlouhodobé kapacity</a>
-                        </div>
-                    </details>
                     <a class="transition-colors hover:text-primary" href="/o-nas.html">O nás</a>
                     <a class="transition-colors hover:text-primary" href="/kontakt.html">Kontakt</a>
                 </nav>
@@ -102,13 +91,6 @@
                 <nav class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-base font-medium">
                     <a class="rounded-lg px-3 py-2 transition hover:bg-white/5" href="/">Domů</a>
                     <a class="rounded-lg px-3 py-2 text-primary" href="/jak-spolupracujeme.html" aria-current="page">Jak spolupracujeme</a>
-                    <div class="rounded-xl border border-white/10 bg-white/5 p-3">
-                        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gray-300">Scénáře</p>
-                        <div class="mt-3 flex flex-col gap-2">
-                            <a class="rounded-lg px-3 py-2 text-sm text-gray-200 transition hover:bg-white/10" href="/krizovy-scenar.html">Krizový scénář</a>
-                            <a class="rounded-lg px-3 py-2 text-sm text-gray-200 transition hover:bg-white/10" href="/dlouhodobe-kapacity.html">Dlouhodobé kapacity</a>
-                        </div>
-                    </div>
                     <a class="rounded-lg px-3 py-2 transition hover:bg-white/5" href="/o-nas.html">O nás</a>
                     <a class="rounded-lg px-3 py-2 transition hover:bg-white/5" href="/kontakt.html">Kontakt</a>
                     <div class="mt-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em]">
@@ -141,11 +123,11 @@
                             <div class="relative z-10">
                                 <p class="text-sm uppercase tracking-[0.28em] text-gray-400">Nejčastěji se jedná o situace, kdy</p>
                                 <ul class="mt-4 space-y-2 text-sm text-gray-200">
-                                    <li>dojde ke změně harmonogramu nebo návazností jednotlivých profesí</li>
-                                    <li>probíhá souběh více zakázek nebo etap v krátkém časovém období</li>
-                                    <li>rozsah prací překročí původní kapacitní možnosti interního týmu</li>
-                                    <li>je potřeba krátkodobě stabilizovat kritickou fázi projektu</li>
-                                    <li>projekt vyžaduje dlouhodobé a předvídatelné zapojení kapacit bez náboru</li>
+                                    <li>- dojde ke změně harmonogramu nebo návazností jednotlivých profesí</li>
+                                    <li>- probíhá souběh více zakázek nebo etap v krátkém časovém období</li>
+                                    <li>- rozsah prací překročí původní kapacitní možnosti interního týmu</li>
+                                    <li>- je potřeba krátkodobě stabilizovat kritickou fázi projektu</li>
+                                    <li>- projekt vyžaduje dlouhodobé a předvídatelné zapojení kapacit bez náboru</li>
                                 </ul>
                                 <p class="mt-4 text-sm text-gray-300">V těchto případech zůstává model spolupráce stejný. DualWorks vstupuje do projektu jako kapacitní subdodávka a přizpůsobuje rozsah a délku zapojení aktuálním potřebám projektu.</p>
                             </div>
@@ -153,14 +135,14 @@
                     </div>
                 </div>
             </section>
-            <section class="bg-background-dark py-20">
+            <section id="scenare" class="bg-background-dark py-20">
                 <div class="mx-auto max-w-6xl px-4 md:px-8">
                     <div class="space-y-4 text-center">
                         <h2 class="text-3xl font-bold tracking-tight">Krátkodobé a dlouhodobé zapojení kapacit</h2>
                         <p class="text-gray-300">Princip spolupráce je stejný – mění se pouze časový horizont a způsob plánování zapojení kapacit.</p>
                     </div>
                     <div class="mt-12 grid gap-6 lg:grid-cols-2">
-                        <article class="relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 shadow-soft before:absolute before:inset-0 before:bg-gradient-to-br before:from-white/10 before:via-white/0 before:to-black/40 before:opacity-80 before:content-['']">
+                        <article id="kratkodobe" class="relative scroll-mt-28 overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 shadow-soft before:absolute before:inset-0 before:bg-gradient-to-br before:from-white/10 before:via-white/0 before:to-black/40 before:opacity-80 before:content-['']">
                             <div class="relative z-10 space-y-3">
                                 <h3 class="text-xl font-semibold">Krátkodobé zapojení – stabilizace kritických fází projektu</h3>
                                 <p class="text-sm text-gray-300">Krátkodobé zapojení kapacit dává smysl v situacích, kdy se projekt dostane pod časový nebo kapacitní tlak a je nutné stabilizovat konkrétní fázi realizace. Typicky se jedná o období, kdy se mění harmonogram, kumulují se návaznosti profesí nebo dochází k neočekávanému rozšíření rozsahu prací.</p>
@@ -168,7 +150,7 @@
                                 <p class="text-sm text-gray-300">Rozsah zapojení je vždy jasně vymezený konkrétní částí projektu a časovým rámcem, po který je kapacitní podpora potřeba.</p>
                             </div>
                         </article>
-                        <article class="relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 shadow-soft before:absolute before:inset-0 before:bg-gradient-to-br before:from-white/10 before:via-white/0 before:to-black/40 before:opacity-80 before:content-['']">
+                        <article id="dlouhodobe" class="relative scroll-mt-28 overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 shadow-soft before:absolute before:inset-0 before:bg-gradient-to-br before:from-white/10 before:via-white/0 before:to-black/40 before:opacity-80 before:content-['']">
                             <div class="relative z-10 space-y-3">
                                 <h3 class="text-xl font-semibold">Dlouhodobé zapojení – plánování kapacit v čase</h3>
                                 <p class="text-sm text-gray-300">Dlouhodobé zapojení kapacit se uplatňuje u projektů, jejichž realizace je rozložena do více etap nebo probíhá v delším časovém horizontu. V těchto případech není cílem řešit akutní problém, ale zajistit plynulost a kontinuitu odborných prací po celou dobu projektu.</p>

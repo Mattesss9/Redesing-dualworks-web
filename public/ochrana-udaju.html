@@ -51,52 +51,46 @@
     <div class="layout-container flex grow flex-col px-4 py-5 md:px-10 lg:px-40">
         <div class="layout-content-container flex flex-col">
 
-            <header class="whitespace-nowrap border-b border-solid border-[#283039] px-4 sm:px-10 py-3 sticky top-0 bg-background-dark z-50">
-                <div class="flex items-center justify-between">
-                    <div class="flex items-center gap-4 text-white">
-                        <a href="index.html" class="flex items-center gap-3">
-                            <img src="https://firebasestorage.googleapis.com/v0/b/dualworks-web.firebasestorage.app/o/Logo%20DW2%20pransparent.png?alt=media&token=77ee5a1a-128f-4fcb-b573-b6c0bf404583" alt="DualWorks s.r.o." class="h-14 md:h-20 w-auto object-contain"/>
-                        </a>
+        <header class="sticky top-0 z-40 border-b border-[#283039] bg-background-dark/90 backdrop-blur">
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 md:px-8">
+                <a href="/" class="flex items-center gap-3 text-white">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/dualworks-web.firebasestorage.app/o/Logo%20DW2%20pransparent.png?alt=media&token=77ee5a1a-128f-4fcb-b573-b6c0bf404583" alt="DualWorks" class="h-12 w-auto md:h-16" />
+                </a>
+                <nav class="hidden items-center gap-5 text-sm font-medium md:flex">
+                    <a class="transition-colors hover:text-primary" href="/">Domů</a>
+                    <a class="transition-colors hover:text-primary" href="/jak-spolupracujeme.html">Jak spolupracujeme</a>
+                    <a class="transition-colors hover:text-primary" href="/o-nas.html">O nás</a>
+                    <a class="transition-colors hover:text-primary" href="/kontakt.html">Kontakt</a>
+                </nav>
+                <div class="hidden items-center gap-4 md:flex">
+                    <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em]">
+                        <a class="rounded-full border border-white/20 px-3 py-1 transition hover:border-primary hover:text-primary" href="/" hreflang="cs">CZ</a>
+                        <a class="rounded-full border border-white/20 px-3 py-1 transition hover:border-primary hover:text-primary" href="/en/" hreflang="en">EN</a>
+                        <a class="rounded-full border border-white/20 px-3 py-1 transition hover:border-primary hover:text-primary" href="/de/" hreflang="de">DE</a>
                     </div>
-                    <div class="hidden md:flex flex-1 justify-end gap-8">
-                        <div class="flex items-center gap-9">
-                            <a class="text-white text-sm font-medium leading-normal" href="index.html#about">O&nbsp;nás</a>
-                            <a class="text-white text-sm font-medium leading-normal" href="index.html#projects">Projekty</a>
-                            <a class="text-white text-sm font-medium leading-normal" href="index.html#career">Kariéra</a>
-                            <a class="text-white text-sm font-medium leading-normal" href="index.html#contact">Kontakt</a>
-                            <a class="text-white text-sm font-medium leading-normal" href="ochrana-udaju.html" aria-current="page">Ochrana osobních údajů</a>
-                            <a class="text-white text-sm font-medium leading-normal" href="podminky-uziti.html">Podmínky užití</a>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <span class="text-white text-sm font-bold leading-normal tracking-[0.015em] border-b-2 border-primary">CZ</span>
-                            <span class="text-gray-500">|</span>
-                            <a class="text-white text-sm font-bold leading-normal tracking-[0.015em] opacity-50 hover:opacity-100" href="en/privacy-policy.html">EN</a>
-                            <span class="text-gray-500">|</span>
-                            <a class="text-white text-sm font-bold leading-normal tracking-[0.015em] opacity-50 hover:opacity-100" href="de/datenschutz.html">DE</a>
-                        </div>
-                    </div>
-                    <button id="mobileMenuButton" class="md:hidden flex items-center justify-center text-white" type="button" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobileMenu">
-                        <span class="material-symbols-outlined">menu</span>
-                    </button>
+                    <a href="/kontakt.html" class="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-primary-light focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                        <span>Nezávazná konzultace</span>
+                        <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+                    </a>
                 </div>
-                <div id="mobileMenu" class="md:hidden hidden flex-col gap-6 border-t border-[#283039] pt-6 mt-4">
-                    <nav class="flex flex-col gap-4 text-white text-sm font-medium leading-normal">
-                        <a class="hover:text-white/80 transition-colors" href="index.html#about">O&nbsp;nás</a>
-                        <a class="hover:text-white/80 transition-colors" href="index.html#projects">Projekty</a>
-                        <a class="hover:text-white/80 transition-colors" href="index.html#career">Kariéra</a>
-                        <a class="hover:text-white/80 transition-colors" href="index.html#contact">Kontakt</a>
-                        <a class="hover:text-white/80 transition-colors" href="ochrana-udaju.html" aria-current="page">Ochrana osobních údajů</a>
-                        <a class="hover:text-white/80 transition-colors" href="podminky-uziti.html">Podmínky užití</a>
-                    </nav>
-                    <div class="flex items-center gap-2">
-                        <span class="text-white text-sm font-bold leading-normal tracking-[0.015em] border-b-2 border-primary">CZ</span>
-                        <span class="text-gray-500">|</span>
-                        <a class="text-white text-sm font-bold leading-normal tracking-[0.015em] opacity-50 hover:opacity-100" href="en/privacy-policy.html">EN</a>
-                        <span class="text-gray-500">|</span>
-                        <a class="text-white text-sm font-bold leading-normal tracking-[0.015em] opacity-50 hover:opacity-100" href="de/datenschutz.html">DE</a>
+                <button type="button" class="inline-flex items-center justify-center rounded-full border border-white/20 p-3 text-white md:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu" data-mobile-menu="trigger">
+                    <span class="material-symbols-outlined text-2xl" aria-hidden="true">menu</span>
+                </button>
+            </div>
+            <div id="mobileMenu" class="md:hidden hidden border-t border-[#283039] bg-background-dark/95 backdrop-blur" data-mobile-menu="panel">
+                <nav class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-base font-medium">
+                    <a class="rounded-lg px-3 py-2 transition hover:bg-white/5" href="/">Domů</a>
+                    <a class="rounded-lg px-3 py-2 transition hover:bg-white/5" href="/jak-spolupracujeme.html">Jak spolupracujeme</a>
+                    <a class="rounded-lg px-3 py-2 transition hover:bg-white/5" href="/o-nas.html">O nás</a>
+                    <a class="rounded-lg px-3 py-2 transition hover:bg-white/5" href="/kontakt.html">Kontakt</a>
+                    <div class="mt-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em]">
+                        <a class="flex-1 rounded-full border border-white/20 px-3 py-2 text-center transition hover:border-primary hover:text-primary" href="/" hreflang="cs">CZ</a>
+                        <a class="flex-1 rounded-full border border-white/20 px-3 py-2 text-center transition hover:border-primary hover:text-primary" href="/en/" hreflang="en">EN</a>
+                        <a class="flex-1 rounded-full border border-white/20 px-3 py-2 text-center transition hover:border-primary hover:text-primary" href="/de/" hreflang="de">DE</a>
                     </div>
-                </div>
-            </header>
+                </nav>
+            </div>
+        </header>
 
             <main class="flex-1">
                 <section class="py-16">
