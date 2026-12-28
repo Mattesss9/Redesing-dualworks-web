@@ -1,6 +1,15 @@
 name: Firebase Hosting - approved production deployment
 on:
   workflow_dispatch:
+    inputs:
+      operation:
+        description: "Verify access (read-only) or deploy Hosting"
+        type: choice
+        required: true
+        default: verify
+        options:
+          - verify
+          - deploy
 
 permissions:
   contents: read
@@ -45,5 +54,9 @@ jobs:
           workload_identity_provider: ${{ vars.PROD_FIREBASE_WIF_PROVIDER }}
           service_account: ${{ vars.PROD_FIREBASE_DEPLOY_SERVICE_ACCOUNT }}
           project_id: dualworks-web
+      - name: Verify Firebase Hosting access without deploying
+        if: inputs.operation == 'verify'
+        run: '"$RUNNER_TEMP/firebase-cli/node_modules/.bin/firebase" hosting:sites:list --project dualworks-web --non-interactive'
       - name: Deploy Hosting only
+        if: inputs.operation == 'deploy'
         run: '"$RUNNER_TEMP/firebase-cli/node_modules/.bin/firebase" deploy --only hosting --project dualworks-web --non-interactive'
